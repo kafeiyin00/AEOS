@@ -1,0 +1,225 @@
+<html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Active Environment-aware Optimal Scanning Control for UAV LiDAR-Inertial Odometry in Complex Scenes</title>
+  <link href="./aeos/style.css" rel="stylesheet">
+  <script type="text/javascript" src="./aeos/jquery.mlens-1.0.min.js"></script>
+  <script type="text/javascript" src="./aeos/jquery.js"></script>
+  <style>
+    .divider {
+      border-right: 2px dashed #737373;
+      width: 2px;
+    }
+  </style>
+  <style>
+    .divider_horizontal {
+      border-top: 2px dashed #737373;
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <div class="content">
+    <h1><strong>Active Environment-aware Optimal Scanning Control for UAV LiDAR-Inertial Odometry in Complex Scenes</strong>
+    </h1>
+
+    <p id="authors">
+      <span>
+        <a>Jianping Li<sup>1</sup></a>
+      </span>
+      <span>
+        <a>Xinhang Xu<sup>1</sup></a>
+      </span>
+      <span>
+        <a>Zhongyuan Liu<sup>1</sup></a>
+      </span>
+      <span>
+        <a>Shenghai Yuan<sup>1</sup></a>
+      </span>
+      <span>
+        <a>Muqing Cao<sup>2</sup></a>
+      </span>
+      <span>
+        <a>Lihua Xie<sup>1</sup></a>
+      </span>
+      <span class="institution">
+        <a href="https://www.ntu.edu.sg/"><sup>1</sup> Nanyang Technological University</a>
+        <a href="https://www.cmu.edu/"><sup>2</sup> Carnegie Mellon University</a>
+      </span> 
+    </p>
+
+    
+    <h3>
+      <center>What can AEOS do?</center>
+    </h3>
+    <div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%; margin-bottom: 15px;">
+      <iframe 
+        src="https://www.youtube.com/embed/hsq0sLi5Sog" 
+        title="AEOS: Active Environment-aware Optimal Scanning Control" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px;">
+      </iframe>
+    </div>
+    <a style="text-align:center">
+      <strong> Active Environment-aware Optimal Scanning Control for UAV LiDAR-Inertial Odometry in Complex Scenes. </strong> 
+      (a) We proposed a bio-inspired active panoramic sensing UAV system for complex scenes.
+      (b) The active sensing agent practices and learns knowledge in a point cloud-based simulation environment via reinforcement learning.
+      (c) The proposed agent is a differentiable hybrid Model Predictive Control (MPC) considering implicit information from scene context and explicit information from uncertainty analysis.
+  </a>
+  
+  <div class="divider_horizontal"></div>
+  
+  <h3>Abstract</h3>
+  <div style="text-align: justify; font-size: 16px; line-height: 1.8; color: #444; background: #f8f9fa; padding: 25px; border-radius: 10px; border-left: 4px solid #667eea;">
+    <p>LiDAR-based UAV perception is limited by narrow field of view and payload constraints. Traditional fixed-speed scanning lacks scene awareness, degrading performance in complex environments.</p>
+    
+    <p><strong>AEOS</strong> combines model predictive control (MPC) and reinforcement learning in a hybrid architecture inspired by owl sensing behavior. An analytical uncertainty model predicts pose observability while a neural network learns implicit cost maps for optimal scanning control.</p>
+    
+    <p>Extensive experiments demonstrate significant odometry improvements compared to baseline methods while maintaining real-time performance for onboard deployment.</p>
+  </div>
+
+
+  </div>
+
+  <div class="content">
+    <h2>Key Features & Contributions</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 20px 0;">
+      <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 15px;">
+        <h4 style="color: white; margin-bottom: 15px;">🦉 Bio-inspired Design</h4>
+        <p style="font-size: 14px; line-height: 1.6;">Inspired by the active sensing behavior of owls, AEOS adapts LiDAR scanning patterns based on environmental context and task requirements.</p>
+      </div>
+      <div style="background: linear-gradient(135deg, #ee91f9 0%, #f5576c 100%); color: white; padding: 20px; border-radius: 15px;">
+        <h4 style="color: white; margin-bottom: 15px;">🤖 Hybrid MPC + RL</h4>
+        <p style="font-size: 14px; line-height: 1.6;">Combines analytical uncertainty models for exploitation with neural networks for exploration, achieving optimal scanning control.</p>
+      </div>
+      <div style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 20px; border-radius: 15px;">
+        <h4 style="color: white; margin-bottom: 15px;">🌍 Real-world Transfer</h4>
+        <p style="font-size: 14px; line-height: 1.6;">Point cloud-based simulation environment enables effective sim-to-real transfer across diverse real-world scenarios.</p>
+      </div>
+      <div style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; padding: 20px; border-radius: 15px;">
+        <h4 style="color: white; margin-bottom: 15px;">⚡ Real-time Performance</h4>
+        <p style="font-size: 14px; line-height: 1.6;">Maintains computational efficiency for onboard deployment while significantly improving odometry accuracy.</p>
+      </div>
+    </div>
+  </div>
+  
+    <div class="content">
+    <h2>Bio-inspired Active Sensing System</h2>
+    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid #43e97b;">
+      <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+        <strong>Owl-inspired Adaptive Scanning:</strong> Traditional UAV LiDAR systems use fixed-speed rotations that ignore environmental complexity. 
+        AEOS mimics the selective attention mechanism of owls, dynamically adjusting scanning patterns based on scene structure and uncertainty, 
+        leading to more efficient data collection and improved localization performance in challenging environments.
+      </p>
+    </div>
+    <h3>
+      <center>Active Sensing Mechanical Design</center>
+    </h3>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 20px; align-items: start;">
+      <div style="display: flex; flex-direction: column;">
+        <img src="./aeos/MECH.png" style="width:100%; height:auto; object-fit:contain; max-height: 400px;" alt="Mechanical Design">
+        <p style="text-align:center; font-size:18px; margin-top:5px;">AEOS-DRONE</p>
+      </div>
+      <div style="display: flex; flex-direction: column;">
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/MECH.mov" style="height:auto; object-fit:contain; max-height: 400px;"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Mechanical Design</p>
+      </div>
+    </div>
+  </div>
+
+
+  </div>
+
+    <div class="content">
+    <h2>Real-world Experiments</h2>
+    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid #f5576c;">
+      <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+        <strong>Challenging Environments:</strong> AEOS has been extensively tested in complex real-world scenarios including industrial facilities and underground environments. 
+        Our experiments demonstrate significant improvements in odometry accuracy compared to fixed-rate scanning, while maintaining real-time performance constraints 
+        essential for autonomous UAV operations.
+      </p>
+    </div>
+    <h3>
+      <center>Field Testing Results</center>
+    </h3>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 20px;">
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/NS-0812.mp4"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Industrial Equipment</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/B6-0812.mp4"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Basement</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/indoor-final.mp4"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Rescue Operation</p>
+      </div>
+    </div>
+    <br><br>
+  </div>
+
+  <div class="content">
+    <h2>Learning & Practice in Simulation Environments</h2>
+    <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid #667eea;">
+      <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+        <strong>Scalable Training Framework:</strong> Our point cloud-based simulation environment incorporates real-world LiDAR maps from diverse global locations, 
+        enabling robust policy learning and effective sim-to-real transfer. The lightweight neural network learns implicit cost maps from panoramic depth representations, 
+        balancing exploration and exploitation for optimal scanning strategies across varied environmental conditions.
+      </p>
+    </div>
+    <h3>
+      <center>World-wide Evaluation in Complex Environments</center>
+    </h3>
+    <img src="./aeos/datasets.png" style="width:100%; margin-bottom:20px;" alt="Dataset Overview"><br>
+    
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 20px;">
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq1.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq1: Lava Tube</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq2.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq2: Cave</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq3.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq3: Eurasia Tunnel </p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq4.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq4: Subway in Wuhan </p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq5.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq5: Tunnel in Wuhan</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq6.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq6: Building in Singapore</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq7.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq7: Building in Singapore</p>
+      </div>
+      <div>
+        <video width="100%" controls autoplay muted loop playsinline src="aeos/seq8.mov"></video>
+        <p style="text-align:center; font-size:18px; margin-top:5px;">Seq8: Forest</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  
+
+</body>
+
+</html>
